@@ -1,0 +1,93 @@
+/* 기본 초기화 */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: sans-serif;
+}
+
+/* 전체 엘리베이터 틀 (왼쪽 이미지 + 오른쪽 조작반) */
+.elevator-container {
+    display: flex;
+    background-color: #ffffff;
+    border: 2px solid #ccc;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* 왼쪽: 이미지가 들어가는 구역 (회색 세로 띠 테두리 포함) */
+.display-panel {
+    padding: 40px;
+    background-color: #e0e0e0; /* 사진 속 이미지 주변의 회색 배경 */
+    border-right: 2px solid #ccc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.display-panel img {
+    width: 500px;
+    height: auto;
+    display: block;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+}
+
+/* 오른쪽: 엘리베이터 조작판 전체 구역 */
+.control-panel {
+    width: 300px;
+    background-color: #d8d8d8; /* 조작판의 연회색 배경 */
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* 상단 층수 표시기 (검은 네모 창에 흰 글씨) */
+.floor-indicator {
+    width: 80%;
+    background-color: #1a1a1a;
+    color: #ffffff;
+    font-size: 60px;
+    font-weight: bold;
+    text-align: center;
+    padding: 10px 0;
+    margin-bottom: 40px;
+    border: 1px solid #000;
+}
+
+/* 층수 버튼들을 세로 2줄로 배치하는 그리드 */
+.button-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 60px); /* 2열 배치 */
+    grid-gap: 20px 40px; /* 위아래 간격 20px, 좌우 간격 40px */
+    justify-content: center;
+}
+
+/* 동그란 엘리베이터 버튼 스타일 */
+.elevator-btn {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    background-color: #262626; /* 사진 속 어두운 버튼 색상 */
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    box-shadow: 1px 2px 4px rgba(0,0,0,0.3);
+    transition: background 0.2s;
+}
+
+/* 버튼에 마우스를 올렸을 때 효과 */
+.elevator-btn:hover {
+    background-color: #555555;
+}
+
+/* 버튼을 클릭했을 때 들어가는 느낌 효과 */
+.elevator-btn:active {
+    background-color: #000000;
+    transform: scale(0.95);
+}

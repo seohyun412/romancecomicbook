@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>학원물 로맨스 만화방</title>
+    <link rel="stylesheet" href="a.css">
+</head>
+<body>
+
+    <div class="elevator-container">
+        
+        <div class="display-panel">
+            <img id="elevator-img"alt="몇층으로 가시겠습니까?">
+        </div>
+
+        <div class="control-panel">
+            
+            <div class="floor-indicator" id="floor-number">1</div>
+            
+            <div class="button-grid" id="button-container"></div>
+            
+        </div>
+
+    </div>
+
+    <script>
+        // 1층부터 16층까지의 이미지 파일명을 순서대로 적어주세요.
+        // (현재 컴퓨터에 있는 실제 파일 이름과 확장자로 변경하셔야 이미지가 뜹니다!)
+        const imageList = [
+            "download19.jpeg", // 1층
+            "download20.jpeg", // 2층
+            "download21.jpeg", // 3층
+            "download22.jpeg", // 4층
+            "download23.jpeg", // 5층
+            "download24.jpeg", // 6층
+            "download25.jpeg", // 7층
+            "download26.jpeg", // 8층
+            "download27.jpeg", // 9층
+            "download28.jpeg", // 9층
+            "download29.jpeg", // 9층
+            "download30.jpeg", // 9층
+            "download31.jpeg", // 9층
+            
+        ];
+
+        const buttonContainer = document.getElementById('button-container');
+        const imgTag = document.getElementById('elevator-img');
+        const floorNumberTag = document.getElementById('floor-number');
+
+        // 반복문으로 16개의 버튼을 자동으로 생성
+        imageList.forEach((imageName, index) => {
+            const floor = index + 1;
+            
+            const button = document.createElement('button');
+            button.className = 'elevator-btn';
+            button.innerText = floor;
+            
+            // 버튼을 클릭했을 때 실행될 기능
+            button.onclick = () => {
+                imgTag.src = imageName;          // 1. 왼쪽 이미지 변경
+                floorNumberTag.innerText = floor; // 2. 오른쪽 상단 층수 숫자 변경
+            };
+
+            buttonContainer.appendChild(button);
+        });
+    </script>
+</body>
+</html>
+

@@ -1,0 +1,1069 @@
+article{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+
+
+.a{
+	background-color: #e9f2f2;
+	width: 100vw;
+	height: 54vh;
+	position: absolute;
+	top: 0px;
+	left: 0px;
+	z-index: -1;}
+
+
+}
+
+	.fan1{
+		width: 20%;
+	height: 40%;
+	position: absolute;
+	top: 30%;
+	left: 40%;
+	background-color: white;
+
+	}
+
+	.fan2{
+		width: 3%;
+	height: 40%;
+	position: absolute;
+	top: 30%;
+	left: 40%;
+	background-color: #946a41;
+
+	}
+
+	.fan3{
+		width: 3%;
+	height: 40%;
+	position: absolute;
+	top: 30%;
+	left: 57%;
+	background-color: #946a41;
+
+	}
+
+.fan4{
+		width: 3%;
+	height: 15%;
+	position: absolute;
+	top: 55%;
+	left: 50%;
+	background-color: #adcde0;
+
+	}
+
+	.fan5{
+		width: 20%;
+	height: 15%;
+	position: absolute;
+	top: 30%;
+	left: 40%;
+	background-color: #f5eeda;
+	color: #3f3fd4;
+
+
+	}
+
+	/* 정면 */
+.jap1{
+    width: 7%;
+    height: 30%;
+    position: absolute;
+    top: 40%;
+    left: 30%;
+    background-color: #7c93cf;
+}
+
+/* 옆면 */
+.jap2{
+    width: 2%;
+    height: 30%;
+    position: absolute;
+    top: 40%;
+    left: 37%;
+    background-color: #4a62a1;
+
+    transform: skewY(-30deg);
+    transform-origin: left;
+}
+
+/* 윗면 */
+.jap3{
+    width: 7%;
+    height: 4%;
+    position: absolute;
+
+    top: 36%;
+    left: 30%;
+
+    background-color: #9baaf1;
+
+    transform: skewX(-60deg);
+    transform-origin: bottom;
+}
+
+.jap4{
+	width: 5%;
+	height: 2%;
+	position: absolute;
+	top: 43%;
+	left: 31%;
+	background-color: white;
+}
+
+.jap5{
+	width: 5%;
+	height: 2%;
+	position: absolute;
+	top: 48%;
+	left: 31%;
+	background-color: white;
+}
+
+.jap6{
+	width: 5%;
+	height: 2%;
+	position: absolute;
+	top: 53%;
+	left: 31%;
+	background-color: white;
+}
+
+.jap7{
+	width: 5%;
+	height: 2%;
+	position: absolute;
+	top: 58%;
+	left: 31%;
+	background-color: white;
+}
+
+.jap8{
+	width: 5%;
+	height: 2%;
+	position: absolute;
+	top: 63%;
+	left: 31%;
+	background-color: white;
+}
+
+
+
+
+.fan6 {
+	width: 4%;
+    height: 40%;
+    position: absolute;
+    top: 30%;
+    left: 60%;
+    background-color: #b5b5b5;
+
+    transform: skewY(-30deg);
+    transform-origin: left;
+}
+
+.fan7 {
+
+    width: 20%;
+    height: 7.5%;
+    position: absolute;
+
+    top: 23%;
+    left: 40%;
+
+    background-color: #ffffff;
+
+    transform: skewX(-60deg);
+    transform-origin: bottom;
+}
+
+.fan8{
+		width: 3%;
+	height: 7%;
+	position: absolute;
+	top: 50%;
+	left: 45%;
+	background-color: #ccf2ff;
+
+	}
+
+/* 정면 */
+.jap9{
+    width: 10%;
+    height: 30%;
+    position: absolute;
+    top: 40%;
+    left: 70%;
+    background-color: #7988ed;
+}
+
+/* 옆면 */
+.jap10{
+    width: 4%;
+    height: 30%;
+    position: absolute;
+    top: 40%;
+    left: 80%;
+    background-color: #4553ad;
+
+    transform: skewY(-30deg);
+    transform-origin: left;
+}
+
+/* 윗면 */
+.jap11{
+    width: 10%;
+    height: 7%;
+    position: absolute;
+
+    top: 33%;
+    left: 70%;
+
+    background-color: #acb7fa;
+
+    transform: skewX(-60deg);
+    transform-origin: bottom;
+}
+
+.jap12{
+	width: 8%;
+	height: 2%;
+	position: absolute;
+	top: 43%;
+	left: 71%;
+	background-color: white;
+}
+.jap13{
+	width: 8%;
+	height: 2%;
+	position: absolute;
+	top: 48%;
+	left: 71%;
+	background-color: white;
+}
+
+.jap14{
+	width: 8%;
+	height: 2%;
+	position: absolute;
+	top: 53%;
+	left: 71%;
+	background-color: white;
+}
+
+.jap15{
+	width: 8%;
+	height: 2%;
+	position: absolute;
+	top: 58%;
+	left: 71%;
+	background-color: white;
+}
+.jap16{
+	width: 8%;
+	height: 2%;
+	position: absolute;
+	top: 63%;
+	left: 71%;
+	background-color: white;
+}
+
+/* 정면 */
+.jap17{
+    width: 5%;
+    height: 20%;
+    position: absolute;
+    top: 50%;
+    left: 23%;
+    background-color: #7988ed;
+}
+
+/* 옆면 */
+.jap18{
+    width: 2%;
+    height: 20%;
+    position: absolute;
+    top: 50%;
+    left: 28%;
+    background-color: #4553ad;
+
+    transform: skewY(-30deg);
+    transform-origin: left;
+}
+
+/* 윗면 */
+.jap19{
+    width: 5%;
+    height: 5%;
+    position: absolute;
+    z-index: -1;
+
+    top: 45%;
+    left: 23%;
+
+    background-color: #acb7fa;
+
+    transform: skewX(-60deg);
+    transform-origin: bottom;
+}
+
+.jap20{
+	width: 3.5%;
+	height: 2%;
+	position: absolute;
+	top: 53%;
+	left: 23.5%;
+	background-color: white;
+}
+
+.jap21{
+	width: 3.5%;
+	height: 2%;
+	position: absolute;
+	top: 58%;
+	left: 23.5%;
+	background-color: white;
+}
+
+.jap22{
+	width: 3.5%;
+	height: 2%;
+	position: absolute;
+	top: 63%;
+	left: 23.5%;
+	background-color: white;
+}
+
+/* 정면 */
+.jap23{
+    width: 7%;
+    height: 30%;
+    position: absolute;
+    top: 40%;
+    left: 85%;
+    background-color: #7c93cf;
+}
+
+/* 옆면 */
+.jap24{
+    width: 2%;
+    height: 30%;
+    position: absolute;
+    top: 40%;
+    left: 92%;
+    background-color: #4a62a1;
+
+    transform: skewY(-30deg);
+    transform-origin: left;
+}
+
+/* 윗면 */
+.jap25{
+    width: 7%;
+    height: 4%;
+    position: absolute;
+
+    top: 36%;
+    left: 85%;
+
+    background-color: #9baaf1;
+
+    transform: skewX(-60deg);
+    transform-origin: bottom;
+}
+
+.jap26{
+	width: 5%;
+	height: 2%;
+	position: absolute;
+	top: 43%;
+	left: 86%;
+	background-color: white;
+}
+
+.jap27{
+	width: 5%;
+	height: 2%;
+	position: absolute;
+	top: 48%;
+	left: 86%;
+	background-color: white;
+}
+
+.jap28{
+	width: 5%;
+	height: 2%;
+	position: absolute;
+	top: 53%;
+	left: 86%;
+	background-color: white;
+}
+
+.jap29{
+	width: 5%;
+	height: 2%;
+	position: absolute;
+	top: 58%;
+	left: 86%;
+	background-color: white;
+}
+
+.jap30{
+	width: 5%;
+	height: 2%;
+	position: absolute;
+	top: 63%;
+	left: 86%;
+	background-color: white;
+}
+
+.jap31{
+	width: 2%;
+	height: 65%;
+	position: absolute;
+	top: 5%;
+	left: 17%;
+	background-color: #dbd0bd;
+}
+
+.jap32{
+	width: 3%;
+	height: 3%;
+	position: absolute;
+	top: 5%;
+	left: 19%;
+	background-color: #827867;
+}
+
+.jap33{
+	width: 3%;
+	height: 3%;
+	position: absolute;
+	top: 10%;
+	left: 19%;
+	background-color: #827867;
+}
+
+.jap34{
+	width: 3%;
+	height: 3%;
+	position: absolute;
+	top: 15%;
+	left: 19%;
+	background-color: #827867;
+}
+
+.jap35{
+	width: 3%;
+	height: 3%;
+	position: absolute;
+	top: 15%;
+	left: 14%;
+	background-color: #827867;
+}
+
+.jap36{
+	width: 3%;
+	height: 3%;
+	position: absolute;
+	top: 10%;
+	left: 14%;
+	background-color: #827867;
+}
+
+.jap37{
+	width: 3%;
+	height: 3%;
+	position: absolute;
+	top: 5%;
+	left: 14%;
+	background-color: #827867;
+}
+
+.jap38{
+	width: 1%;
+	height: 65%;
+	position: absolute;
+	top: 5%;
+	left: 18%;
+	background-color: #b5a68d;
+}
+
+.jap39{
+	width: 80%;
+	height: 1%;
+	position: absolute;
+	top: 5%;
+	left: 22%;
+	background-color: black;
+}
+
+.jap40{
+	width: 80%;
+	height: 1%;
+	position: absolute;
+	top: 10%;
+	left: 22%;
+	background-color: black;
+}
+
+.jap41{
+	width: 80%;
+	height: 1%;
+	position: absolute;
+	top: 15%;
+	left: 22%;
+	background-color: black;
+}
+
+.jap42{
+	width: 14%;
+	height: 1%;
+	position: absolute;
+	top: 15%;
+	left: 0%;
+	background-color: black;
+}
+
+.jap43{
+	width: 14%;
+	height: 1%;
+	position: absolute;
+	top: 10%;
+	left: 0%;
+	background-color: black;
+}
+.jap44{
+	width: 14%;
+	height: 1%;
+	position: absolute;
+	top: 5%;
+	left: 0%;
+	background-color: black;
+}
+
+.jap45{
+	width: 100%;
+	height: 60%;
+	position: absolute;
+	top: 80%;
+	left: 0%;
+	background-color:#ff570f;
+}
+
+.jap46{
+	width: 2%;
+	height: 10%;
+	position: absolute;
+	top: 70%;
+	left: 50.5%;
+	background-color:#ff570f;
+}
+
+
+
+	.b{
+	background-color: #e9f2f2;
+	width: 40vw;
+	height: 50vh;
+	position: absolute;
+	top: 450px;
+	left: 0vw;
+}
+
+/* 정면 */
+.sha1{
+    width: 7%;
+    height: 30%;
+    position: absolute;
+    top: 40%;
+    left: 30%;
+    background-color: #ffcb78;
+}
+
+/* 옆면 */
+.sha2{
+    width: 4%;
+    height: 30%;
+    position: absolute;
+    top: 40%;
+    left: 37%;
+    background-color: #c4964b;
+
+    transform: skewY(-30deg);
+    transform-origin: left;
+}
+
+/* 윗면 */
+.sha3{
+    width: 7%;
+    height: 4%;
+    position: absolute;
+
+    top: 36%;
+    left: 30%;
+
+    background-color: #faecd7;
+
+    transform: skewX(-60deg);
+    transform-origin: bottom;
+}
+
+.sha4{
+	width: 5%;
+    height: 1%;
+    position: absolute;
+
+    top: 41%;
+    left: 31%;
+
+    background-color: white;
+
+}
+
+.sha5{
+	width: 5%;
+    height: 1%;
+    position: absolute;
+
+    top: 44%;
+    left: 31%;
+
+    background-color: white;
+
+}
+
+.sha6{
+	width: 5%;
+    height: 1%;
+    position: absolute;
+
+    top: 47%;
+    left: 31%;
+
+    background-color: white;
+
+}
+
+.sha7{
+	width: 5%;
+    height: 1%;
+    position: absolute;
+
+    top: 50%;
+    left: 31%;
+
+    background-color: white;
+
+}
+
+.sha8{
+	width: 5%;
+    height: 1%;
+    position: absolute;
+
+    top: 53%;
+    left: 31%;
+
+    background-color: white;
+
+}
+
+.sha9{
+	width: 5%;
+    height: 1%;
+    position: absolute;
+
+    top: 56%;
+    left: 31%;
+
+    background-color: white;
+
+}
+
+.sha10{
+	width: 5%;
+    height: 1%;
+    position: absolute;
+
+    top: 59%;
+    left: 31%;
+
+    background-color: white;
+
+}
+
+.sha11{
+	width: 5%;
+    height: 1%;
+    position: absolute;
+
+    top: 62%;
+    left: 31%;
+
+    background-color: white;
+
+}
+
+.sha12{
+	width: 5%;
+    height: 1%;
+    position: absolute;
+
+    top: 65%;
+    left: 31%;
+
+    background-color: white;
+
+}
+
+/* 정면 */
+.sha13{
+    width: 20%;
+    height: 50%;
+    position: absolute;
+    top: 20%;
+    left: 40%;
+    background-color: #ffcb78;
+}
+
+/* 옆면 */
+.sha14{
+    width: 10%;
+    height: 50%;
+    position: absolute;
+    top: 20%;
+    left: 60%;
+    background-color: #c4964b;
+
+    transform: skewY(-30deg);
+    transform-origin: left;
+}
+
+/* 윗면 */
+.sha15{
+    width: 20%;
+    height: 10%;
+    position: absolute;
+
+    top: 10%;
+    left: 40%;
+
+    background-color: #faecd7;
+
+    transform: skewX(-60deg);
+    transform-origin: bottom;
+}
+
+.sha16{
+	width: 20%;
+    height: 10%;
+    position: absolute;
+
+    top: 20%;
+    left: 40%;
+    color: #3f3fd4;
+
+    background-color: white;
+
+}
+
+.sha17{
+	width: 15%;
+    height: 5%;
+    position: absolute;
+
+    top: 35%;
+    left: 42%;
+
+    background-color: white;
+
+}
+
+.sha18{
+	width: 15%;
+    height: 5%;
+    position: absolute;
+
+    top: 42%;
+    left: 42%;
+
+    background-color: white;
+
+}
+
+.sha19{
+	width: 15%;
+    height: 5%;
+    position: absolute;
+
+    top: 49%;
+    left: 42%;
+
+    background-color: white;
+
+}
+
+.sha20{
+	width: 7%;
+    height: 10%;
+    position: absolute;
+
+    top: 60%;
+    left: 42%;
+
+    background-color: #d7f5fa;
+
+}
+
+
+.sha21{
+	width: 20%;
+    height: 100%;
+    position: absolute;
+
+    top: 0%;
+    left: 80%;
+
+    background-color: #ff570f;
+
+}
+
+.sha22{
+	width: 100%;
+    height: 10%;
+    position: absolute;
+
+    top: 80%;
+    left: 0%;
+
+    background-color: #ff570f;
+
+}
+
+.sha23{
+	width: 5%;
+    height: 10%;
+    position: absolute;
+
+    top: 70%;
+    left: 43%;
+
+    background-color: #ff570f;
+
+}
+
+
+
+
+
+.c{
+	background-color: #e9f2f2;
+	width: 60vw;
+	height: 50vh;
+	position: absolute;
+	bottom: 0px;
+	left: 40vw;
+
+/* 정면 */
+.per1{
+    width: 30%;
+    height: 30%;
+    position: absolute;
+    top: 40%;
+    left: 10%;
+    background-color: #3e4a85;
+}
+
+/* 옆면 */
+.per2{
+    width: 4%;
+    height: 30%;
+    position: absolute;
+    top: 40%;
+    left: 40%;
+    background-color: #1e2752;
+
+    transform: skewY(-30deg);
+    transform-origin: left;
+}
+
+/* 윗면 */
+.per3{
+    width: 30%;
+    height: 5%;
+    position: absolute;
+
+    top: 35%;
+    left: 10%;
+
+    background-color: #b8bfe6;
+
+    transform: skewX(-60deg);
+    transform-origin: bottom;
+}
+
+
+.per4{
+	width: 30%;
+    height: 10%;
+    position: absolute;
+
+    top: 40%;
+    left: 10%;
+
+    color: #3f3fd4;
+
+    background-color: white;
+
+}
+
+.per5{
+	width: 5%;
+    height: 15%;
+    position: absolute;
+
+    top: 55%;
+    left: 20%;
+
+    background-color: #e8fbff;
+
+}
+
+/* 정면 */
+.per6{
+    width: 7%;
+    height: 30%;
+    position: absolute;
+    top: 40%;
+    left: 70%;
+    background-color: #7c93cf;
+}
+
+/* 옆면 */
+.per7{
+    width: 3%;
+    height: 30%;
+    position: absolute;
+    top: 40%;
+    left: 77%;
+    background-color: #4a62a1;
+
+    transform: skewY(-30deg);
+    transform-origin: left;
+}
+
+/* 윗면 */
+.per8{
+    width: 7%;
+    height: 4%;
+    position: absolute;
+
+    top: 36%;
+    left: 70%;
+
+    background-color: #9baaf1;
+
+    transform: skewX(-60deg);
+    transform-origin: bottom;
+}
+
+.per9{
+	width: 5%;
+    height: 3%;
+    position: absolute;
+
+    top: 43%;
+    left: 71%;
+
+    background-color: white;
+
+}
+
+.per10{
+	width: 5%;
+    height: 3%;
+    position: absolute;
+
+    top: 48%;
+    left: 71%;
+
+    background-color: white;
+
+}
+
+.per11{
+	width: 5%;
+    height: 3%;
+    position: absolute;
+
+    top: 53%;
+    left: 71%;
+
+    background-color: white;
+
+}
+
+.per12{
+	width: 5%;
+    height: 3%;
+    position: absolute;
+
+    top: 58%;
+    left: 71%;
+
+    background-color: white;
+
+}
+
+.per13{
+	width: 5%;
+    height: 3%;
+    position: absolute;
+
+    top: 63%;
+    left: 71%;
+
+    background-color: white;
+
+}
+
+.per14{
+	width: 100%;
+    height: 10%;
+    position: absolute;
+
+    top: 80%;
+    left: 0%;
+
+    background-color: #ff570f;
+
+}
+
+.per15{
+	width: 3%;
+    height: 10%;
+    position: absolute;
+
+    top: 70%;
+    left: 21%;
+
+    background-color: #ff570f;
+
+}
+
+
+
+
+
+
+
+
+
+
